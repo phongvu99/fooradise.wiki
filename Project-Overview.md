@@ -2,7 +2,7 @@ Welcome to our wiki!
 <div>This is a wiki</div>
 <div>Spaghetti and meatballs!</div>
 
-<h1>ProjectNoah</h1>
+<h1>fooradise</h1>
 <h3>Project Description</h3>
 <p>A website dedicated to creating dishes without ovens, for Alzheimer</p>
 <h3>Contents</h3>
